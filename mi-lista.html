@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Lista - KitsuList</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-dark text-light min-vh-100 d-flex flex-column">
+
+    <!-- Navbar superior -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-secondary sticky-top py-2">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="./index.html">
+                Kitsu<span class="text-warning">List</span>
+            </a>
+
+            <div class="d-flex flex-wrap align-items-center gap-2">
+                <span id="usuarioLista" class="badge bg-secondary text-light px-3 py-2"></span>
+                <a href="./index.html" class="btn btn-outline-primary btn-sm fw-semibold">
+                    Ver Catálogo
+                </a>
+                <a href="./admin.html" id="linkAdmin" class="btn btn-warning btn-sm fw-semibold text-dark d-none">
+                    Panel Admin
+                </a>
+                <button type="button" id="btnCerrarSesion" class="btn btn-outline-danger btn-sm">
+                    Cerrar sesión
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main class="container my-4 flex-grow-1">
+        <div id="alertaLista" class="alert alert-info border-0 shadow-sm d-none" role="alert"></div>
+
+        <!-- Encabezado de la lista -->
+        <div class="p-4 rounded-4 bg-black border border-secondary shadow-sm mb-4">
+            <div class="row align-items-center g-3">
+                <div class="col-md-8">
+                    <span class="badge bg-info text-dark fw-semibold mb-2">Colección Personal</span>
+                    <h1 class="h3 fw-bold mb-1">Mi Lista de Animes</h1>
+                    <p class="text-secondary small mb-0">
+                        Revisa los animes que agregaste desde el catálogo o elimínalos cuando quieras.
+                    </p>
+                </div>
+
+                <div class="col-md-4 text-md-end">
+                    <div class="mb-2">
+                        <span class="badge bg-primary fs-6 px-3 py-2" id="totalAnimesLista">0 animes</span>
+                    </div>
+                    <button type="button" id="btnVaciarLista" class="btn btn-outline-danger btn-sm fw-semibold">
+                        Vaciar lista
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contenedor de animes guardados -->
+        <div id="contenedorMiLista" class="row g-4"></div>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="bg-black text-secondary text-center py-3 border-top border-secondary small">
+        KitsuList · Tu lista personal con Bootstrap 5
+    </footer>
+
+    <script src="./JS/mi-lista.js"></script>
+</body>
+</html>
